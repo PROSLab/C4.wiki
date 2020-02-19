@@ -88,13 +88,15 @@ height="1.3163156167979002in"}
 Now to run the project it is necessary to simultaneously execute the
 client part and the server part:
 
--   **Run SPMClient:** first at level Project-folder\\SPMClient you need
+-   **Run SPMClient:** 
+>first at level Project-folder\\SPMClient you need
     > to execute the command npm install and then npm start. Once npm
     > start is finished, usually an Angular Live Development Server will
     > listen on "ipAddress:port-number". If you try to use the platform
     > now, it won\'t work because the server is offline.
 
--   **Run SPMServer:** Open Java EE IDE, then in the top menu click on
+-   **Run SPMServer:** 
+>Open Java EE IDE, then in the top menu click on
     > File, then Import, then Existing Maven Project choosing as Root
     > Directory the folder SPMServer and putting the check on the
     > suggested pom.xml file. Click on finish and wait for the project
