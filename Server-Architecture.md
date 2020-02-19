@@ -1,4 +1,9 @@
-<h2><strong>Server Architecture</strong></h2>
+Server part is built using <b>Java Spring WebFlux</b> and <b>Maven</b>. Maven is a project management tool which encompasses a project object model, a set of standards, a project life cycle, a dependency management system, and logic for executing plugin goals at defined phases in a life cycle. Instead of downloading and placing the jars manually in the project, we use Maven to automate the process. Maven defines the dependencies in the <b>pom.xml (Project object model) </b>, which is located at the root application level:
+
+
+
+
+
 <p>Other than dependency management, Maven helps in cleaning and building the project. It is incorporated in Eclipse and can be used as well via command prompt.</p>
 <p>&nbsp;</p>
 <p>To obtain a non-blocking web stack to handle concurrency with a small number of threads and scale with fewer hardware resources, we used Java Spring WebFlux, in particular we used a Functional Endpoints programming model: Lambda-based and functional programming model, with set of utilities that the application can use to route and handle requests.</p>
