@@ -1,4 +1,4 @@
-![](media/image40.png){width="2.401042213473316in"
+![](med![](D:\UNIVERSITA\SPM\SPM-2018-SSRFC\SPMClient\src\assets\images\logo-icon .jpg)ia/image40.png){width="2.401042213473316in"
 height="3.010442913385827in"}
 
 **Università degli studi di Camerino**
