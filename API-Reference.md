@@ -1,4 +1,3 @@
-<h2><strong>API Reference</strong></h2>
 <p>We made a REST server that exposes a set of APIs for managing users and files. The following list contains all the APIs that our server exposes to the client.</p>
 <p><strong>api/user/login</strong></p>
 <ul>
