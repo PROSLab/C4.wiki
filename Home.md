@@ -26,11 +26,11 @@
 <p>&nbsp;&ldquo; ng serve --port &ldquo;yourPort&rdquo; --host&nbsp; &ldquo;yourIpAddress&rdquo;&nbsp; (personalize settings) or</p>
 <p>&ldquo;ng serve&rdquo; (default settings, localhost:4200)</p>
 
-<a href="https://ibb.co/kJQynKj"><img src="https://i.ibb.co/YXpW92m/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>forum di facebook</a><br />
+<a href="https://ibb.co/kJQynKj"><img src="https://i.ibb.co/YXpW92m/image.png" alt="image" border="0"></a><br/>
 <p>For the server, in the &ldquo;CorsConfig.java&rdquo; file, you have to change the variable &ldquo;ALLOWED-ORIGIN&rdquo;.</p>
 <p>Obviously you have to set the same client&rsquo;s&nbsp; ip address and port.</p>
 
-<a href="https://ibb.co/3zFLxDd"><img src="https://i.ibb.co/zJ203yx/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>forum di facebook</a><br />
+<a href="https://ibb.co/3zFLxDd"><img src="https://i.ibb.co/zJ203yx/image.png" alt="image" border="0"></a><br/>
 
 <p>Now to run the project it is necessary to simultaneously execute the client part and the server part:</p>
 <ul>
