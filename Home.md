@@ -12,11 +12,7 @@
 <p>The registered user will have at his disposal a search-bar to search for a bpmn model in a repository and will be able to share his own models with other users.</p>
 <p>User can use &ldquo;C4 TOOL &ndash; COLLABORATION VS CHOREOGRAPHY CONFORMANCE CHECKING IN BPMN 2&rdquo;, <strong>&nbsp;</strong>the C4 formal framework aims at supporting modelers to automatically check whether a collaboration conforms to a prescribed choreography.</p>
 <p>It&rsquo;s also possible to join two differents collaboration models using &ldquo;merge&rdquo; option. The tool allows you to join two different models (like sender and receiver), connecting the right&nbsp; matching message flow, if they are.</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+
 <h2><strong>Installation (on local machine)</strong></h2>
 <p>Before downloading the project you need to prepare your local machine: for client-side project part Node.js is needed; instead for the server-side part you need to install Eclipse IDE for Java EE Developers.</p>
 <p>Since the frontend part of the project was made with Angular, to start it you will need Node.js; while the server part is built using Java Spring WebFlux with Maven and then you'll need Java EE IDE to run the server. Now you can clone or download our project in GitHub repository.</p>
@@ -33,7 +29,9 @@
 <a href="https://ibb.co/kJQynKj"><img src="https://i.ibb.co/YXpW92m/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>forum di facebook</a><br />
 <p>For the server, in the &ldquo;CorsConfig.java&rdquo; file, you have to change the variable &ldquo;ALLOWED-ORIGIN&rdquo;.</p>
 <p>Obviously you have to set the same client&rsquo;s&nbsp; ip address and port.</p>
-<p>&nbsp;</p>
+
+<a href="https://ibb.co/3zFLxDd"><img src="https://i.ibb.co/zJ203yx/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>forum di facebook</a><br />
+
 <p>Now to run the project it is necessary to simultaneously execute the client part and the server part:</p>
 <ul>
 <li><strong>Run SPMClient:</strong> first at level Project-folder\SPMClient you need to execute the command npm install and then npm start. Once npm start is finished, usually an Angular Live Development Server will listen on &ldquo;ipAddress:port-number&rdquo;. If you try to use the platform now, it won't work because the server is offline.</li>
