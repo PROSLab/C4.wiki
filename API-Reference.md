@@ -20,7 +20,9 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+
+<a href="https://ibb.co/kMTswv7"><img src="https://i.ibb.co/mSKV2gj/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/user/signin</strong></p>
 <ul>
 <li><strong>description</strong>:</li>
@@ -44,7 +46,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/2sJbKKk"><img src="https://i.ibb.co/Brk1ssC/image.png" alt="image" border="0"></a><br />
+
 <p>api/user/pswRecovery</p>
 <ul>
 <li><strong>description</strong>:</li>
@@ -65,6 +68,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/VV6Qd8D"><img src="https://i.ibb.co/kKZ9pF0/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/user/changePassword</strong></p>
 <ul>
 <li><strong>description</strong>:</li>
@@ -87,8 +92,9 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/1RhvhY2"><img src="https://i.ibb.co/bNqWqjd/image.png" alt="image" border="0"></a><br />
+
+
 <p><strong>api/user/getUser</strong></p>
 <ul>
 <li><strong>description:</strong></li>
@@ -109,8 +115,9 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+
+<a href="https://ibb.co/yq82m5f"><img src="https://i.ibb.co/m4HprtD/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/createRepository</strong></p>
 <ul>
 <li><strong>description:</strong></li>
@@ -136,7 +143,9 @@
 </ul>
 <p><strong>&nbsp;</strong></p>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+
+<a href="https://ibb.co/ZzzXHVS"><img src="https://i.ibb.co/N22C1sr/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/createFolder</strong></p>
 <ul>
 <li><strong>description</strong>:</li>
@@ -160,8 +169,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/DGZ3hdf"><img src="https://i.ibb.co/VHsXR6Y/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/createFile</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -190,7 +199,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/BZzcvhV"><img src="https://i.ibb.co/MV2ZKzD/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/uploadFile</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -259,10 +269,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/WxHjNJF"><img src="https://i.ibb.co/h7gwxzH/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/getAllRepo</strong></p>
 <ul>
 <li><strong>Description:</strong></li>
@@ -283,7 +291,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/f18cVBZ/image.png" alt="image" border="0"></a><br />
+
 <p><strong>&nbsp;</strong></p>
 <p><strong>api/file/getRepoSpec</strong></p>
 <ul>
@@ -305,6 +314,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/SKKkWp3"><img src="https://i.ibb.co/FBBQNtD/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/getAllFile</strong></p>
 <ul>
 <li><strong>Description</strong>: this API returns a JSON with a list of file inside a repository or a folder. The params needed are "idRepository" and "idFolder" (optional).</li>
@@ -323,7 +334,9 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/HPJ6v5s"><img src="https://i.ibb.co/4SQzyhG/image.png" alt="image" border="0"></a><br />
+
+
 <p><strong>api/file/getAllFolders</strong></p>
 <ul>
 <li><strong>Description:</strong></li>
@@ -344,7 +357,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/6HPpyKY"><img src="https://i.ibb.co/pfzs1H2/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/getFolderSpec</strong></p>
 <ul>
 <li><strong>Description:</strong></li>
@@ -365,7 +379,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/0FWj8pw"><img src="https://i.ibb.co/wwbN3Zv/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/createNewVersion</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -387,7 +402,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/zhtwc36"><img src="https://i.ibb.co/1f4xVCz/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/modifyRepoName</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -409,6 +425,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/nwYjTsz"><img src="https://i.ibb.co/K5fWYjF/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/modifyFileName</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -430,7 +448,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/WxV0P69"><img src="https://i.ibb.co/K0KDLXZ/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/modifyRepoVisibility</strong></p>
 <ul>
 <li><strong>Description:</strong></li>
@@ -452,6 +471,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/GJG6qvj"><img src="https://i.ibb.co/FWcrFbt/image.png" alt="image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>forum di facebook</a><br />
+
 <p><strong>api/file/modifyFolderName</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -473,7 +494,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/vq4W1Xb"><img src="https://i.ibb.co/1QGNZz3/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/getFileSpec</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -494,6 +516,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/WWj5Xpt"><img src="https://i.ibb.co/VW59Gpm/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/getAllRepoPublic</strong></p>
 <ul>
 <li><strong>Description</strong>: this API is used to retrive information for all the public repository in the database. No params are needed.</li>
@@ -507,6 +531,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/Y33bBgk"><img src="https://i.ibb.co/1LLbGcq/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/deleteVersion</strong></p>
 <ul>
 <li><strong>Description:</strong></li>
@@ -528,7 +554,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/WsXLC06"><img src="https://i.ibb.co/6NSkQ8m/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/exportCollection</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -549,6 +576,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/g7M8VJt"><img src="https://i.ibb.co/8BDwc9P/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/moveFile</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -573,7 +602,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/Tk6jzSQ"><img src="https://i.ibb.co/L8mj4WT/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/deleteFile</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -597,7 +627,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
-<p>&nbsp;</p>
+<a href="https://ibb.co/PzVV02X"><img src="https://i.ibb.co/7N00L3M/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/file/addValidity</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -621,6 +652,8 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/XDhyT9R"><img src="https://i.ibb.co/gd5vCGK/image.png" alt="image" border="0"></a><br />
+
 <p><strong>api/share/repository</strong></p>
 <ul>
 <li><strong>Description</strong>:</li>
@@ -642,6 +675,9 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/sRs0pg3"><img src="https://i.ibb.co/C8Vkpw0/image.png" alt="image" border="0"></a><br />
+
+
 <p><strong>api/share/file</strong></p>
 <ul>
 <li><strong>Description:</strong></li>
@@ -666,6 +702,9 @@
 </li>
 </ul>
 <p><strong>Usage example:</strong></p>
+<a href="https://ibb.co/rw65wD3"><img src="https://i.ibb.co/crF2r4w/image.png" alt="image" border="0"></a><br />
+
+
 <p><strong>/api/modelcheck/upload</strong></p>
 <ul>
 <li><strong>Description:</strong></li>
