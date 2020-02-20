@@ -102,4 +102,6 @@
 <a href="https://ibb.co/PtZwHBN"><img src="https://i.ibb.co/jHvgX7T/image.png" alt="image" border="0"></a><br />
 
 <p>Then you can check the&nbsp; equivalence of the two models that show the result and a counterExample.</p>
-<p>&nbsp;</p>
+
+<a href="https://ibb.co/vjsbr3H"><img src="https://i.ibb.co/HHN0MtV/image.png" alt="image" border="0"></a><br />
+
