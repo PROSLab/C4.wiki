@@ -4,12 +4,7 @@
 
 <p>Documentazione progetto Business Process Digitalization and Cloud Computing</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-
-<p><strong>Your online repository for .bpmn models</strong></p>
+<h2><p><strong>Your online repository for .bpmn models</strong></p><h2>
 <p><strong>&nbsp;</strong></p>
 <p><strong>&nbsp;</strong></p>
 <p><strong>Abstract</strong></p>
