@@ -4,8 +4,7 @@
 
 <p>Documentazione progetto Business Process Digitalization and Cloud Computing</p>
 
-<h2><strong>Your online repository for .bpmn models</strong><h2>
-
+<h2>Your online repository for .bpmn models<h2>
 <strong>Abstract</strong>
 <p>The project consists of a web platform which allows users to register and access the different .bpmn files uploaded to the platform repositories. Briefly, each registered user has a private repository accessible only to that user, while he can have access to all public repositories also of other users. Within a repository the user can create a .bpmn model, create folders, delete model or move folders.</p>
 <p>The user can use both collaboration and choreography model within his repositories.</p>
